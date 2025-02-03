@@ -1,4 +1,4 @@
-### Once you have logged in you will be able to view your user data displayed in a table in the home page.### 
+### Once you have logged in you will be able to view your user data displayed in a table in the home page.
 
 ***
 
